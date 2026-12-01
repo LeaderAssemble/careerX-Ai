@@ -17,7 +17,7 @@
     "qa": "sh scripts/smoke.sh && SMOKE_LANG=hi sh scripts/smoke.sh && sh scripts/interact.sh"
   },
   "dependencies": {
-    "dotenv": "^18.0.4",
+    "dotenv": "^18.0.10",
     "fast-xml-parser": "^5.11.1",
     "lucide-react": "^1.48.0",
     "mysql2": "^3.24.4",
