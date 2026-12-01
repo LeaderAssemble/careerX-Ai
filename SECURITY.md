@@ -1,21 +1,15 @@
 # Security Policy
 
-## Supported Versions
+## Supported versions
 
-Use this section to tell people about which versions of your project are
-currently being supported with security updates.
+Security fixes are provided for the latest version on the default branch.
 
-| Version | Supported          |
-| ------- | ------------------ |
-| 5.1.x   | :white_check_mark: |
-| 5.0.x   | :x:                |
-| 4.0.x   | :white_check_mark: |
-| < 4.0   | :x:                |
+## Report a vulnerability
 
-## Reporting a Vulnerability
+Please use GitHub's private vulnerability reporting (repository **Security** tab → **Report a vulnerability**) and do not publish details before a fix is available. Include affected versions, impact, and reproduction steps. Avoid accessing or modifying data that is not yours, and avoid disrupting the service.
 
-Use this section to tell people how to report a vulnerability.
+If private reporting is not enabled, contact the repository owner privately through GitHub. Please allow reasonable time for acknowledgement and remediation.
 
-Tell them where to go, how often they can expect to get an update on a
-reported vulnerability, what to expect if the vulnerability is accepted or
-declined, etc.
+## Maintainer checklist
+
+Keep credentials out of Git. Use deployment secret stores, rotate any exposed credentials, review dependency update alerts, and require reviewed pull requests for changes to the default branch.
